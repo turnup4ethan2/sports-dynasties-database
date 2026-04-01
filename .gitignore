@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+node_modules/
+ai_summary_cache.json
+dist/
+*.pyc
