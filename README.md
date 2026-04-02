@@ -84,5 +84,3 @@ The backend is designed so that the embedding function is pluggable:
   - `ANTHROPIC_API_KEY` – your Claude API key.
   - `CLAUDE_EMBEDDING_MODEL` – the embedding model name you want to use.
 
-The concrete wiring lives in `backend/embeddings.py`. Once you are ready, I can help you plug in your exact Claude model name and verify one end‑to‑end request.
-
